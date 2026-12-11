@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><title>relay</title><p id=s>…</p>
+<script>
+// Hands the post picture to the Meta Business Suite tab that framed this page.
+(async()=>{try{const b=await (await fetch('fan_rank_post.png',{cache:'no-store'})).blob();
+let n=0;const t=setInterval(()=>{n++;window.parent.postMessage({claudePost:b},'https://business.facebook.com');s.textContent='sent '+n;if(n>15)clearInterval(t);},400);}
+catch(e){s.textContent='err '+e.message;}})();
+</script>
